@@ -1,0 +1,10 @@
+# Build outputs & local signing keys
+android/build/
+android/build-*/
+*.apk
+!releases/Arise-Beats-v2.6.apk
+*.idsig
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
